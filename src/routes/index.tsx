@@ -356,117 +356,114 @@ function Services() {
   );
 }
 
-function Mobile() {
-  const items = [
+function MobileAndCoverage() {
+  const mobileItems = [
     { icon: Truck, t: "Equipe móvel completa", d: "Van equipada com ferramentas, escadas e instrumentos de medição." },
     { icon: Home, t: "Casa, apartamento ou comércio", d: "Atendemos residências, condomínios, lojas e escritórios." },
     { icon: AlarmClock, t: "Plantão real 24h", d: "Madrugada, feriado e fim de semana com o mesmo padrão técnico." },
     { icon: ShieldCheck, t: "Preço combinado antes", d: "Diagnóstico e valor aprovados por você antes de iniciar." },
   ];
-  return (
-    <section className="bg-primary py-20 text-primary-foreground lg:py-28">
-      <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 lg:grid-cols-2">
-        <Reveal>
-          <span className="text-xs font-bold uppercase tracking-[0.2em] text-accent">
-            Empresa de área de serviço
-          </span>
-          <h2 className="mt-3 font-display text-3xl font-extrabold uppercase tracking-tight sm:text-4xl">
-            Você não vai até nós. Nós vamos até você.
-          </h2>
-          <p className="mt-5 leading-relaxed text-primary-foreground/80">
-            A RBS Eletricista não trabalha com loja física de balcão. Todo o atendimento é móvel: ao
-            receber seu chamado, deslocamos a equipe até o endereço informado — casa, apartamento,
-            condomínio ou comércio — já com todas as ferramentas necessárias para diagnosticar e
-            resolver o problema na mesma visita.
-          </p>
-          <a
-            href={wa("Olá! Quero agendar um atendimento no meu endereço.")}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-8 inline-flex items-center gap-2 rounded-full surface-accent px-6 py-3.5 font-bold text-accent-foreground shadow-accent transition-transform duration-300 hover:scale-105"
-          >
-            <MessageCircle className="size-5" /> Enviar meu endereço no WhatsApp
-          </a>
-        </Reveal>
 
-        <div className="grid gap-4 sm:grid-cols-2">
-          {items.map((it, i) => (
-            <Reveal key={it.t} delay={i * 100}>
-              <div className="h-full rounded-2xl border border-primary-foreground/15 bg-primary-foreground/5 p-6 card-lift">
-                <it.icon className="size-7 text-accent" />
-                <h3 className="mt-4 font-display text-lg font-bold uppercase tracking-wide">{it.t}</h3>
-                <p className="mt-2 text-sm text-primary-foreground/75">{it.d}</p>
-              </div>
-            </Reveal>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
-}
-
-function Coverage() {
   return (
     <section id="cobertura" className="bg-secondary py-20 lg:py-28">
       <div className="mx-auto max-w-6xl px-4">
-        <SectionTitle
-          kicker="Cobertura geográfica"
-          title="Onde a RBS atende"
-          text="Plantão 24h em Barueri e cidades vizinhas da Grande São Paulo."
-        />
-
-        <div className="mt-12 grid gap-5 lg:grid-cols-2">
+        <div className="grid items-center gap-10 lg:grid-cols-2">
           <Reveal>
-            <div className="h-full rounded-2xl border border-border bg-card p-7 shadow-soft">
-              <h3 className="font-display text-xl font-bold uppercase tracking-wide text-foreground">
-                Cidades atendidas
-              </h3>
-              <ul className="mt-5 grid gap-3 sm:grid-cols-2">
-                {CITIES.map((c) => (
-                  <li key={c} className="flex items-center gap-2 text-sm font-semibold text-foreground">
-                    <MapPin className="size-4 shrink-0 text-accent-hot" /> {c}
-                  </li>
-                ))}
-              </ul>
-            </div>
+            <span className="text-xs font-bold uppercase tracking-[0.2em] text-accent-hot">
+              Empresa de área de serviço
+            </span>
+            <h2 className="mt-3 font-display text-3xl font-extrabold uppercase tracking-tight text-foreground sm:text-4xl">
+              Você não vai até nós. Nós vamos até você.
+            </h2>
+            <p className="mt-5 leading-relaxed text-muted-foreground">
+              A RBS Eletricista não trabalha com loja física de balcão. Todo o atendimento é móvel: ao
+              receber seu chamado, deslocamos a equipe até o endereço informado — casa, apartamento,
+              condomínio ou comércio — já com todas as ferramentas necessárias para diagnosticar e
+              resolver o problema na mesma visita.
+            </p>
+            <a
+              href={wa("Olá! Quero agendar um atendimento no meu endereço.")}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-8 inline-flex items-center gap-2 rounded-full surface-accent px-6 py-3.5 font-bold text-accent-foreground shadow-accent transition-transform duration-300 hover:scale-105"
+            >
+              <MessageCircle className="size-5" /> Enviar meu endereço no WhatsApp
+            </a>
           </Reveal>
 
-          <Reveal delay={120}>
-            <div className="h-full rounded-2xl border border-border bg-card p-7 shadow-soft">
-              <h3 className="font-display text-xl font-bold uppercase tracking-wide text-foreground">
-                Bairros com atendimento rápido
-              </h3>
-              <ul className="mt-5 flex flex-wrap gap-2">
-                {NEIGHBORHOODS.map((b) => (
-                  <li
-                    key={b}
-                    className="rounded-full border border-border bg-secondary px-3.5 py-1.5 text-sm font-medium text-graphite transition-colors hover:border-accent hover:text-accent-foreground"
-                  >
-                    {b}
-                  </li>
-                ))}
-              </ul>
+          <div className="grid gap-4 sm:grid-cols-2">
+            {mobileItems.map((it, i) => (
+              <Reveal key={it.t} delay={i * 100}>
+                <div className="h-full rounded-2xl border border-border bg-card p-6 shadow-soft card-lift">
+                  <it.icon className="size-7 text-accent-hot" />
+                  <h3 className="mt-4 font-display text-lg font-bold uppercase tracking-wide text-foreground">{it.t}</h3>
+                  <p className="mt-2 text-sm text-muted-foreground">{it.d}</p>
+                </div>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+
+        <div className="mt-14">
+          <SectionTitle
+            kicker="Cobertura geográfica"
+            title="Onde a RBS atende"
+            text="Plantão 24h em Barueri e cidades vizinhas da Grande São Paulo."
+          />
+
+          <div className="mt-10 grid gap-5 lg:grid-cols-2">
+            <Reveal>
+              <div className="h-full rounded-2xl border border-border bg-card p-7 shadow-soft">
+                <h3 className="font-display text-xl font-bold uppercase tracking-wide text-foreground">
+                  Cidades atendidas
+                </h3>
+                <ul className="mt-5 grid gap-3 sm:grid-cols-2">
+                  {CITIES.map((c) => (
+                    <li key={c} className="flex items-center gap-2 text-sm font-semibold text-foreground">
+                      <MapPin className="size-4 shrink-0 text-accent-hot" /> {c}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </Reveal>
+
+            <Reveal delay={120}>
+              <div className="h-full rounded-2xl border border-border bg-card p-7 shadow-soft">
+                <h3 className="font-display text-xl font-bold uppercase tracking-wide text-foreground">
+                  Bairros com atendimento rápido
+                </h3>
+                <ul className="mt-5 flex flex-wrap gap-2">
+                  {NEIGHBORHOODS.map((b) => (
+                    <li
+                      key={b}
+                      className="rounded-full border border-border bg-secondary px-3.5 py-1.5 text-sm font-medium text-graphite transition-colors hover:border-accent hover:text-accent-foreground"
+                    >
+                      {b}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </Reveal>
+          </div>
+
+          <Reveal delay={160}>
+            <div className="mt-5 flex flex-col items-start gap-4 rounded-2xl border border-accent/40 bg-accent/10 p-6 sm:flex-row sm:items-center sm:justify-between">
+              <p className="text-sm leading-relaxed text-foreground">
+                <strong>Está na divisa ou em um bairro vizinho?</strong> Fale com a gente mesmo assim —
+                muitas vezes temos equipe já circulando pela sua região. Confirmamos a disponibilidade
+                imediata em poucos minutos.
+              </p>
+              <a
+                href={wa("Olá! Meu bairro está na lista? Quero checar disponibilidade de atendimento.")}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="shrink-0 rounded-full bg-primary px-5 py-3 text-sm font-bold text-primary-foreground transition-transform duration-300 hover:scale-105"
+              >
+                Checar meu bairro
+              </a>
             </div>
           </Reveal>
         </div>
-
-        <Reveal delay={160}>
-          <div className="mt-6 flex flex-col items-start gap-4 rounded-2xl border border-accent/40 bg-accent/10 p-6 sm:flex-row sm:items-center sm:justify-between">
-            <p className="text-sm leading-relaxed text-foreground">
-              <strong>Está na divisa ou em um bairro vizinho?</strong> Fale com a gente mesmo assim —
-              muitas vezes temos equipe já circulando pela sua região. Confirmamos a disponibilidade
-              imediata em poucos minutos.
-            </p>
-            <a
-              href={wa("Olá! Meu bairro está na lista? Quero checar disponibilidade de atendimento.")}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="shrink-0 rounded-full bg-primary px-5 py-3 text-sm font-bold text-primary-foreground transition-transform duration-300 hover:scale-105"
-            >
-              Checar meu bairro
-            </a>
-          </div>
-        </Reveal>
       </div>
     </section>
   );
@@ -812,8 +809,7 @@ function Landing() {
       <Header />
       <Hero />
       <Services />
-      <Mobile />
-      <Coverage />
+      <MobileAndCoverage />
       <QuoteForm />
       <Testimonials />
       <Faq />
