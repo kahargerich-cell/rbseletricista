@@ -809,8 +809,7 @@ function Landing() {
       <Header />
       <Hero />
       <Services />
-      <Mobile />
-      <Coverage />
+      <MobileAndCoverage />
       <QuoteForm />
       <Testimonials />
       <Faq />
