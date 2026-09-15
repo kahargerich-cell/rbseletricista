@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { useEffect, useState, type FormEvent } from "react";
+import { useEffect, useState } from "react";
 import {
   AlarmClock,
   ChevronDown,
@@ -24,6 +24,11 @@ import {
 import { Reveal } from "@/components/site/reveal";
 import logo from "@/assets/rbs-logo.png.asset.json";
 import heroImg from "@/assets/hero-eletricista.jpg";
+import videoEmergencias from "@/assets/rbs-emergencias-24h.mp4.asset.json";
+import videoEmergencia from "@/assets/rbs-emergencia-24h.mp4.asset.json";
+import videoLustres from "@/assets/rbs-lustres-luxo-sao-paulo.mp4.asset.json";
+import videoLuxo from "@/assets/rbs-servico-luxo.mp4.asset.json";
+import videoLuxoSaoPaulo from "@/assets/rbs-servico-luxo-sao-paulo.mp4.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -54,7 +59,7 @@ const NAV = [
   { label: "Início", href: "#inicio" },
   { label: "Serviços", href: "#servicos" },
   { label: "Cobertura", href: "#cobertura" },
-  { label: "Orçamento", href: "#orcamento" },
+  { label: "Vídeos", href: "#videos" },
   { label: "FAQ", href: "#faq" },
 ];
 
@@ -116,6 +121,14 @@ const NEIGHBORHOODS = [
   "Vale do Sol",
   "Jardim Alberto",
   "Recanto Phrynéa",
+];
+
+const VIDEOS = [
+  { src: videoLustres.url, title: "Instalação de lustres de luxo", place: "São Paulo" },
+  { src: videoLuxoSaoPaulo.url, title: "Serviço elétrico de alto padrão", place: "São Paulo" },
+  { src: videoEmergencia.url, title: "Atendimento de emergência 24 horas", place: "Barueri e região" },
+  { src: videoLuxo.url, title: "Acabamento e instalação profissional", place: "Barueri e região" },
+  { src: videoEmergencias.url, title: "Plantão para emergências elétricas", place: "Atendimento 24 horas" },
 ];
 
 const TESTIMONIALS = [
@@ -292,7 +305,9 @@ function Hero() {
               Chamar no WhatsApp (Emergência)
             </a>
             <a
-              href="#orcamento"
+              href={wa("Olá! Gostaria de solicitar um orçamento para serviço elétrico.")}
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 rounded-full border border-primary-foreground/30 px-7 py-4 text-base font-semibold text-primary-foreground transition-all duration-300 hover:scale-[1.03] hover:border-accent hover:text-accent"
             >
               Solicitar Orçamento Imediato
@@ -469,161 +484,37 @@ function MobileAndCoverage() {
   );
 }
 
-function QuoteForm() {
-  const [sent, setSent] = useState(false);
-
-  const onSubmit = (e: FormEvent<HTMLFormElement>) => {
-    e.preventDefault();
-    const f = new FormData(e.currentTarget);
-    const msg = [
-      `*Novo chamado — RBS Eletricista*`,
-      `Nome: ${f.get("nome")}`,
-      `Telefone: ${f.get("telefone")}`,
-      `Serviço: ${f.get("servico")}`,
-      `Imóvel: ${f.get("imovel")}`,
-      `Localidade: ${f.get("local")}`,
-      `Tipo de atendimento: ${f.get("atendimento")}`,
-      `Detalhes: ${f.get("detalhes") || "-"}`,
-    ].join("\n");
-    setSent(true);
-    window.open(wa(msg), "_blank", "noopener,noreferrer");
-  };
-
-  const field =
-    "w-full rounded-xl border border-border bg-background px-4 py-3 text-sm text-foreground outline-none transition-all duration-200 placeholder:text-muted-foreground focus:border-accent focus:ring-4 focus:ring-accent/20";
-
+function VideoGallery() {
   return (
-    <section id="orcamento" className="bg-background py-20 lg:py-28">
-      <div className="mx-auto max-w-3xl px-4">
+    <section id="videos" className="bg-background py-20 lg:py-28">
+      <div className="mx-auto max-w-6xl px-4">
         <SectionTitle
-          kicker="Orçamento e emergência"
-          title="Solicite atendimento em 30 segundos"
-          text="Preencha o essencial. Sem cadastro, sem espera: seu chamado vai direto para o plantão."
+          kicker="RBS em ação"
+          title="Conheça nosso trabalho"
+          text="Veja alguns dos nossos atendimentos, instalações e acabamentos realizados em Barueri, região e São Paulo."
         />
-
-        <Reveal delay={120}>
-          <form
-            onSubmit={onSubmit}
-            className="mt-10 grid gap-4 rounded-3xl border border-border bg-card p-6 shadow-lift sm:p-8 sm:grid-cols-2"
-          >
-            <div className="sm:col-span-2">
-              <label className="mb-1.5 block text-sm font-semibold text-foreground">Nome completo</label>
-              <input name="nome" required maxLength={100} placeholder="Seu nome" className={field} />
-            </div>
-
-            <div>
-              <label className="mb-1.5 block text-sm font-semibold text-foreground">
-                Telefone / WhatsApp (com DDD)
-              </label>
-              <input
-                name="telefone"
-                required
-                inputMode="tel"
-                pattern="[0-9()\s+-]{10,20}"
-                placeholder="(11) 90000-0000"
-                className={field}
-              />
-            </div>
-
-            <div>
-              <label className="mb-1.5 block text-sm font-semibold text-foreground">
-                Qual o serviço necessário?
-              </label>
-              <select name="servico" required defaultValue="" className={field}>
-                <option value="" disabled>
-                  Selecione o serviço
-                </option>
-                {SERVICES.map((s) => (
-                  <option key={s.title} value={s.title}>
-                    {s.title}
-                  </option>
-                ))}
-                <option value="Outro / não sei identificar">Outro / não sei identificar</option>
-              </select>
-            </div>
-
-            <div>
-              <label className="mb-1.5 block text-sm font-semibold text-foreground">Tipo de imóvel</label>
-              <select name="imovel" required defaultValue="" className={field}>
-                <option value="" disabled>
-                  Selecione
-                </option>
-                {["Casa", "Apartamento", "Comércio", "Condomínio"].map((o) => (
-                  <option key={o} value={o}>
-                    {o}
-                  </option>
-                ))}
-              </select>
-            </div>
-
-            <div>
-              <label className="mb-1.5 block text-sm font-semibold text-foreground">
-                Localidade (bairro e cidade)
-              </label>
-              <input
-                name="local"
-                required
-                maxLength={120}
-                placeholder="Jardim Silveira, Barueri"
-                className={field}
-              />
-            </div>
-
-            <fieldset className="sm:col-span-2">
-              <legend className="mb-2 text-sm font-semibold text-foreground">Tipo de atendimento</legend>
-              <div className="grid gap-3 sm:grid-cols-2">
-                {[
-                  { v: "Urgência / Emergência 24h", d: "Preciso agora" },
-                  { v: "Orçamento / Agendamento", d: "Posso agendar" },
-                ].map((o, i) => (
-                  <label
-                    key={o.v}
-                    className="flex cursor-pointer items-start gap-3 rounded-xl border border-border bg-secondary p-4 transition-all duration-200 hover:border-accent has-[:checked]:border-accent has-[:checked]:bg-accent/10"
-                  >
-                    <input
-                      type="radio"
-                      name="atendimento"
-                      value={o.v}
-                      defaultChecked={i === 0}
-                      className="mt-1 accent-[oklch(0.7_0.19_45)]"
-                    />
-                    <span>
-                      <span className="block text-sm font-bold text-foreground">{o.v}</span>
-                      <span className="block text-xs text-muted-foreground">{o.d}</span>
-                    </span>
-                  </label>
-                ))}
-              </div>
-            </fieldset>
-
-            <div className="sm:col-span-2">
-              <label className="mb-1.5 block text-sm font-semibold text-foreground">
-                Detalhes do problema (opcional)
-              </label>
-              <textarea
-                name="detalhes"
-                rows={3}
-                maxLength={800}
-                placeholder="Ex.: disjuntor desarmando toda vez que ligo o chuveiro"
-                className={field}
-              />
-            </div>
-
-            <button
-              type="submit"
-              className="sm:col-span-2 mt-1 inline-flex items-center justify-center gap-2 rounded-full surface-accent px-8 py-4 text-base font-extrabold uppercase tracking-wide text-accent-foreground shadow-accent transition-transform duration-300 hover:scale-[1.02]"
-            >
-              <Zap className="size-5" /> Solicitar Atendimento Imediato
-            </button>
-
-            {sent && (
-              <p className="sm:col-span-2 text-center text-sm font-medium text-muted-foreground">
-                Seu chamado foi aberto no WhatsApp. Se a janela não abrir, toque no botão verde
-                flutuante.
-              </p>
-            )}
-          </form>
-        </Reveal>
+        <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-5">
+          {VIDEOS.map((video, i) => (
+            <Reveal key={video.title} delay={i * 80} className={i < 2 ? "lg:col-span-2" : ""}>
+              <article className="group overflow-hidden rounded-2xl border border-border bg-card shadow-soft card-lift">
+                <video
+                  src={video.src}
+                  controls
+                  playsInline
+                  preload="metadata"
+                  aria-label={video.title}
+                  className="aspect-[9/16] w-full bg-primary object-cover"
+                />
+                <div className="p-4">
+                  <h3 className="font-display text-xl font-bold uppercase text-foreground">{video.title}</h3>
+                  <p className="mt-1 flex items-center gap-1.5 text-xs font-semibold text-muted-foreground">
+                    <MapPin className="size-3.5 text-accent-hot" /> {video.place}
+                  </p>
+                </div>
+              </article>
+            </Reveal>
+          ))}
+        </div>
       </div>
     </section>
   );
@@ -810,7 +701,7 @@ function Landing() {
       <Hero />
       <Services />
       <MobileAndCoverage />
-      <QuoteForm />
+      <VideoGallery />
       <Testimonials />
       <Faq />
       <Footer onPrivacy={() => setPrivacy(true)} />
