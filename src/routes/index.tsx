@@ -196,9 +196,9 @@ function Header() {
             <img src={logo.url} alt="RBS Eletricista Barueri e Região" className="size-9 object-contain" />
           </span>
           <span className="leading-tight text-primary-foreground">
-            <span className="block font-display text-lg font-bold tracking-wide">RBS Eletricista</span>
+            <span className="block font-display text-lg font-bold tracking-wide">RBS Eletricista Barueri &amp; Região</span>
             <span className="block text-[11px] uppercase tracking-[0.18em] opacity-70">
-              Barueri e Região
+              DO PROJETO DO ZERO Á EMERGÊNCIA 24H
             </span>
           </span>
         </a>
