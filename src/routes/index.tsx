@@ -225,7 +225,7 @@ function Header() {
             className="hidden items-center gap-2 rounded-full surface-accent px-5 py-2.5 text-sm font-bold text-accent-foreground shadow-accent transition-transform duration-300 hover:scale-105 sm:inline-flex"
           >
             <Instagram className="size-4" />
-            @rbseletricistabaruerioficial
+            Siga no Instagram
           </a>
           <button
             onClick={() => setOpen((v) => !v)}
@@ -255,7 +255,7 @@ function Header() {
             rel="noopener noreferrer"
             className="mt-3 flex items-center justify-center gap-2 rounded-full surface-accent px-5 py-3 text-sm font-bold text-accent-foreground"
           >
-            <Instagram className="size-4" /> @rbseletricistabaruerioficial
+            <Instagram className="size-4" /> Siga no Instagram
           </a>
         </div>
       )}
