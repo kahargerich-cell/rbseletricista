@@ -6,7 +6,7 @@ import {
   Cable,
   Gauge,
   Home,
-  Instagram,
+  
   Lightbulb,
   MapPin,
   Menu,
@@ -53,9 +53,9 @@ export const Route = createFileRoute("/")({
   component: Landing,
 });
 
-const WHATSAPP = "5511999999999";
+const WHATSAPP = "5511979618350";
 const wa = (msg: string) => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`;
-const INSTAGRAM = "https://www.instagram.com/rbseletricistabaruerioficial";
+const EMERGENCY_MSG = "EMERGÊNCIA: preciso de eletricista 24h agora. Meu endereço é:";
 
 const NAV = [
   { label: "Início", href: "#inicio" },
@@ -219,13 +219,13 @@ function Header() {
 
         <div className="flex items-center gap-2">
           <a
-            href={INSTAGRAM}
+            href={wa(EMERGENCY_MSG)}
             target="_blank"
             rel="noopener noreferrer"
-            className="hidden items-center gap-2 rounded-full surface-accent px-5 py-2.5 text-sm font-bold text-accent-foreground shadow-accent transition-transform duration-300 hover:scale-105 sm:inline-flex"
+            className="hidden items-center gap-2 rounded-full bg-destructive px-5 py-2.5 text-sm font-bold text-destructive-foreground shadow-lg shadow-destructive/30 transition-transform duration-300 hover:scale-105 sm:inline-flex"
           >
-            <Instagram className="size-4" />
-            Siga no Instagram
+            <MessageCircle className="size-4" />
+            Emergência 24h - Chamar no WhatsApp
           </a>
           <button
             onClick={() => setOpen((v) => !v)}
@@ -250,12 +250,12 @@ function Header() {
             </a>
           ))}
           <a
-            href={INSTAGRAM}
+            href={wa(EMERGENCY_MSG)}
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-3 flex items-center justify-center gap-2 rounded-full surface-accent px-5 py-3 text-sm font-bold text-accent-foreground"
+            className="mt-3 flex items-center justify-center gap-2 rounded-full bg-destructive px-5 py-3 text-sm font-bold text-destructive-foreground"
           >
-            <Instagram className="size-4" /> Siga no Instagram
+            <MessageCircle className="size-4" /> Emergência 24h - Chamar no WhatsApp
           </a>
         </div>
       )}
