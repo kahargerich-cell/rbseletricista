@@ -24,7 +24,7 @@ import {
 } from "lucide-react";
 import { Reveal } from "@/components/site/reveal";
 import logo from "@/assets/rbs-logo.png.asset.json";
-import heroImg from "@/assets/hero-eletricista.jpg";
+import heroImg from "@/assets/eletricista-altura-industrial.jpg";
 import videoEmergencias from "@/assets/rbs-emergencias-24h.mp4.asset.json";
 import videoEmergencia from "@/assets/rbs-emergencia-24h.mp4.asset.json";
 import videoLustres from "@/assets/rbs-lustres-luxo-sao-paulo.mp4.asset.json";
@@ -48,6 +48,8 @@ export const Route = createFileRoute("/")({
         content:
           "Plantão elétrico 24 horas em Barueri e região. Equipe móvel vai até sua casa, condomínio ou comércio com rapidez e segurança.",
       },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: Landing,
@@ -189,16 +191,16 @@ function Header() {
   return (
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
-        scrolled ? "glass-header shadow-soft" : "bg-primary"
+        scrolled ? "glass-header shadow-soft" : "bg-graphite"
       }`}
     >
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3">
+      <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3">
         <a href="#inicio" className="flex items-center gap-3">
-          <span className="grid size-11 place-items-center rounded-xl bg-background p-1">
+          <span className="grid size-11 place-items-center rounded-sm bg-background p-1">
             <img src={logo.url} alt="RBS Eletricista Barueri e Região" className="size-9 object-contain" />
           </span>
           <span className="leading-tight text-primary-foreground">
-            <span className="block font-display text-lg font-bold tracking-wide">RBS Eletricista Barueri &amp; Região</span>
+            <span className="block font-display text-lg font-bold uppercase tracking-wide">RBS Eletricista Barueri &amp; Região</span>
             <span className="block text-[11px] uppercase tracking-[0.18em] opacity-70">
               DO PROJETO DO ZERO Á EMERGÊNCIA 24H
             </span>
@@ -210,7 +212,7 @@ function Header() {
             <a
               key={item.href}
               href={item.href}
-              className="text-sm font-medium text-primary-foreground/75 transition-colors hover:text-accent"
+              className="border-b border-transparent py-2 text-xs font-bold uppercase tracking-wide text-primary-foreground/75 transition-colors hover:border-accent hover:text-primary-foreground"
             >
               {item.label}
             </a>
@@ -222,7 +224,7 @@ function Header() {
             href={wa(EMERGENCY_MSG)}
             target="_blank"
             rel="noopener noreferrer"
-            className="hidden items-center gap-2 rounded-full bg-destructive px-5 py-2.5 text-sm font-bold text-destructive-foreground shadow-lg shadow-destructive/30 transition-transform duration-300 hover:scale-105 sm:inline-flex"
+            className="hidden items-center gap-2 rounded-sm bg-destructive px-5 py-2.5 text-sm font-bold text-destructive-foreground shadow-accent transition-transform duration-300 hover:-translate-y-0.5 sm:inline-flex"
           >
             <MessageCircle className="size-4" />
             Emergência 24h - Chamar no WhatsApp
@@ -230,7 +232,7 @@ function Header() {
           <button
             onClick={() => setOpen((v) => !v)}
             aria-label="Abrir menu"
-            className="grid size-10 place-items-center rounded-lg text-primary-foreground lg:hidden"
+            className="grid size-10 place-items-center rounded-sm border border-primary-foreground/20 text-primary-foreground lg:hidden"
           >
             {open ? <X className="size-5" /> : <Menu className="size-5" />}
           </button>
@@ -238,7 +240,7 @@ function Header() {
       </div>
 
       {open && (
-        <div className="border-t border-primary-foreground/10 bg-primary px-4 pb-5 pt-2 lg:hidden">
+        <div className="border-t border-primary-foreground/15 bg-graphite px-4 pb-5 pt-2 lg:hidden">
           {NAV.map((item) => (
             <a
               key={item.href}
@@ -253,7 +255,7 @@ function Header() {
             href={wa(EMERGENCY_MSG)}
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-3 flex items-center justify-center gap-2 rounded-full bg-destructive px-5 py-3 text-sm font-bold text-destructive-foreground"
+            className="mt-3 flex items-center justify-center gap-2 rounded-sm bg-destructive px-5 py-3 text-sm font-bold text-destructive-foreground"
           >
             <MessageCircle className="size-4" /> Emergência 24h - Chamar no WhatsApp
           </a>
@@ -271,26 +273,27 @@ function Hero() {
   ];
 
   return (
-    <section id="inicio" className="relative overflow-hidden surface-hero pt-28 pb-20 lg:pt-36 lg:pb-28">
+    <section id="inicio" className="relative min-h-[760px] overflow-hidden bg-graphite pt-28 pb-16 lg:min-h-[820px] lg:pt-40 lg:pb-20">
       <img
         src={heroImg}
         alt="Eletricista da RBS trabalhando em quadro elétrico durante atendimento noturno em Barueri"
         width={1280}
         height={960}
-        className="absolute inset-0 size-full object-cover opacity-30"
+        className="absolute inset-0 size-full object-cover object-[64%_center]"
       />
-      <div className="absolute inset-0 bg-gradient-to-r from-primary via-primary/85 to-primary/40" />
+      <div className="absolute inset-0 surface-hero" />
+      <div className="absolute inset-0 industrial-grid opacity-30" />
 
-      <div className="relative mx-auto grid max-w-6xl gap-10 px-4">
-        <Reveal className="max-w-3xl">
-          <span className="inline-flex items-center gap-2 rounded-full border border-accent/40 bg-accent/10 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.16em] text-accent">
-            <span className="size-2 animate-pulse rounded-full bg-accent" />
+      <div className="relative mx-auto grid max-w-7xl gap-14 px-4">
+        <Reveal className="max-w-4xl border-l-4 border-accent pl-5 sm:pl-8">
+          <span className="inline-flex items-center gap-2 border border-primary-foreground/25 bg-graphite/60 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.16em] text-primary-foreground">
+            <span className="size-2 animate-pulse bg-accent" />
             Emergência elétrica agora
           </span>
-          <h1 className="mt-5 font-display text-4xl font-extrabold uppercase leading-[1.05] tracking-tight text-primary-foreground sm:text-5xl lg:text-6xl">
+          <h1 className="mt-5 font-display text-5xl font-extrabold uppercase leading-[0.95] text-primary-foreground sm:text-6xl lg:text-7xl">
             Eletricista de Emergência 24 Horas em Barueri e Região
           </h1>
-          <p className="mt-5 max-w-2xl text-base leading-relaxed text-primary-foreground/80 sm:text-lg">
+          <p className="mt-6 max-w-2xl text-base leading-relaxed text-primary-foreground/85 sm:text-lg">
             Está com um problema elétrico agora? Apagões, cheiro de queimado ou disjuntores
             desarmando? Nossa equipe móvel vai até a sua residência ou comércio com rapidez e total
             segurança.
@@ -301,7 +304,7 @@ function Hero() {
               href={wa("EMERGÊNCIA: preciso de eletricista 24h agora. Meu endereço é:")}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 rounded-full surface-accent px-7 py-4 text-base font-bold text-accent-foreground shadow-accent transition-transform duration-300 hover:scale-[1.04]"
+              className="inline-flex items-center justify-center gap-2 rounded-sm bg-primary px-7 py-4 text-base font-bold text-primary-foreground shadow-accent transition-transform duration-300 hover:-translate-y-1"
             >
               <MessageCircle className="size-5" />
               Chamar no WhatsApp (Emergência)
@@ -310,36 +313,36 @@ function Hero() {
               href={wa("Olá! Gostaria de solicitar um orçamento para serviço elétrico.")}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 rounded-full border border-primary-foreground/30 px-7 py-4 text-base font-semibold text-primary-foreground transition-all duration-300 hover:scale-[1.03] hover:border-accent hover:text-accent"
+              className="inline-flex items-center justify-center gap-2 rounded-sm border border-primary-foreground/45 bg-graphite/30 px-7 py-4 text-base font-semibold text-primary-foreground transition-all duration-300 hover:-translate-y-1 hover:border-primary-foreground"
             >
               Solicitar Orçamento Imediato
             </a>
           </div>
         </Reveal>
 
-        <div className="grid gap-3 sm:grid-cols-3">
-          {badges.map((b, i) => (
-            <Reveal key={b.label} delay={150 + i * 120}>
-              <div className="flex items-center gap-3 rounded-2xl border border-primary-foreground/15 bg-primary-foreground/5 px-4 py-4 backdrop-blur-sm card-lift">
+        <div className="overflow-hidden border-y border-primary-foreground/20 bg-graphite/70 py-3 backdrop-blur-sm">
+          <div className="credential-track flex gap-4 px-4">
+            {[...badges, ...badges].map((b, i) => (
+              <div key={`${b.label}-${i}`} aria-hidden={i >= badges.length} className="flex min-w-[260px] items-center gap-3 border-r border-primary-foreground/20 px-5 py-2 sm:min-w-[340px]">
                 <b.icon className="size-6 shrink-0 text-accent" />
-                <span className="text-sm font-semibold text-primary-foreground">{b.label}</span>
+                <span className="font-display text-lg font-bold uppercase tracking-wide text-primary-foreground">{b.label}</span>
               </div>
-            </Reveal>
-          ))}
+            ))}
+          </div>
         </div>
       </div>
     </section>
   );
 }
 
-function SectionTitle({ kicker, title, text }: { kicker: string; title: string; text?: string }) {
+function SectionTitle({ kicker, title, text, inverse = false }: { kicker: string; title: string; text?: string; inverse?: boolean }) {
   return (
     <Reveal className="mx-auto max-w-2xl text-center">
-      <span className="text-xs font-bold uppercase tracking-[0.2em] text-accent-hot">{kicker}</span>
-      <h2 className="mt-3 font-display text-3xl font-extrabold uppercase tracking-tight text-foreground sm:text-4xl">
+      <span className="text-xs font-bold uppercase tracking-[0.2em] text-accent">{kicker}</span>
+      <h2 className={`mt-3 font-display text-4xl font-extrabold uppercase leading-none sm:text-5xl ${inverse ? "text-primary-foreground" : "text-foreground"}`}>
         {title}
       </h2>
-      {text && <p className="mt-4 text-muted-foreground">{text}</p>}
+      {text && <p className={`mt-4 leading-relaxed ${inverse ? "text-primary-foreground/70" : "text-muted-foreground"}`}>{text}</p>}
     </Reveal>
   );
 }
@@ -347,7 +350,7 @@ function SectionTitle({ kicker, title, text }: { kicker: string; title: string; 
 function Services() {
   return (
     <section id="servicos" className="bg-background py-20 lg:py-28">
-      <div className="mx-auto max-w-6xl px-4">
+      <div className="mx-auto max-w-7xl px-4">
         <SectionTitle
           kicker="Catálogo de serviços"
           title="Tudo em elétrica, feito no seu endereço"
@@ -356,11 +359,11 @@ function Services() {
         <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {SERVICES.map((s, i) => (
             <Reveal key={s.title} delay={i * 70}>
-              <article className="group h-full rounded-2xl border border-border bg-card p-6 shadow-soft card-lift">
-                <span className="grid size-12 place-items-center rounded-xl bg-primary text-accent transition-colors duration-300 group-hover:surface-accent group-hover:text-accent-foreground">
+              <article className="industrial-card group h-full rounded-sm border border-border bg-card p-6 shadow-soft card-lift">
+                <span className="grid size-12 place-items-center rounded-sm bg-graphite text-primary-foreground transition-colors duration-300 group-hover:bg-primary">
                   <s.icon className="size-6" />
                 </span>
-                <h3 className="mt-5 font-display text-xl font-bold uppercase tracking-wide text-foreground">
+                <h3 className="mt-5 font-display text-2xl font-bold uppercase leading-none text-foreground">
                   {s.title}
                 </h3>
                 <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{s.text}</p>
@@ -382,14 +385,14 @@ function MobileAndCoverage() {
   ];
 
   return (
-    <section id="cobertura" className="bg-secondary py-20 lg:py-28">
-      <div className="mx-auto max-w-6xl px-4">
+    <section id="cobertura" className="border-y border-border bg-secondary py-20 lg:py-28">
+      <div className="mx-auto max-w-7xl px-4">
         <div className="grid items-center gap-10 lg:grid-cols-2">
           <Reveal>
             <span className="text-xs font-bold uppercase tracking-[0.2em] text-accent-hot">
               Empresa de área de serviço
             </span>
-            <h2 className="mt-3 font-display text-3xl font-extrabold uppercase tracking-tight text-foreground sm:text-4xl">
+            <h2 className="mt-3 font-display text-4xl font-extrabold uppercase leading-none text-foreground sm:text-5xl">
               Você não vai até nós. Nós vamos até você.
             </h2>
             <p className="mt-5 leading-relaxed text-muted-foreground">
@@ -402,7 +405,7 @@ function MobileAndCoverage() {
               href={wa("Olá! Quero agendar um atendimento no meu endereço.")}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-8 inline-flex items-center gap-2 rounded-full surface-accent px-6 py-3.5 font-bold text-accent-foreground shadow-accent transition-transform duration-300 hover:scale-105"
+              className="mt-8 inline-flex items-center gap-2 rounded-sm bg-primary px-6 py-3.5 font-bold text-primary-foreground shadow-accent transition-transform duration-300 hover:-translate-y-1"
             >
               <MessageCircle className="size-5" /> Enviar meu endereço no WhatsApp
             </a>
@@ -411,8 +414,8 @@ function MobileAndCoverage() {
           <div className="grid gap-4 sm:grid-cols-2">
             {mobileItems.map((it, i) => (
               <Reveal key={it.t} delay={i * 100}>
-                <div className="h-full rounded-2xl border border-border bg-card p-6 shadow-soft card-lift">
-                  <it.icon className="size-7 text-accent-hot" />
+                <div className="industrial-card h-full rounded-sm border border-border bg-card p-6 shadow-soft card-lift">
+                  <it.icon className="size-7 text-accent" />
                   <h3 className="mt-4 font-display text-lg font-bold uppercase tracking-wide text-foreground">{it.t}</h3>
                   <p className="mt-2 text-sm text-muted-foreground">{it.d}</p>
                 </div>
@@ -430,14 +433,14 @@ function MobileAndCoverage() {
 
           <div className="mt-10 grid gap-5 lg:grid-cols-2">
             <Reveal>
-              <div className="h-full rounded-2xl border border-border bg-card p-7 shadow-soft">
+               <div className="industrial-card h-full rounded-sm border border-border bg-card p-7 shadow-soft">
                 <h3 className="font-display text-xl font-bold uppercase tracking-wide text-foreground">
                   Cidades atendidas
                 </h3>
                 <ul className="mt-5 grid gap-3 sm:grid-cols-2">
                   {CITIES.map((c) => (
                     <li key={c} className="flex items-center gap-2 text-sm font-semibold text-foreground">
-                      <MapPin className="size-4 shrink-0 text-accent-hot" /> {c}
+                       <MapPin className="size-4 shrink-0 text-accent" /> {c}
                     </li>
                   ))}
                 </ul>
@@ -445,7 +448,7 @@ function MobileAndCoverage() {
             </Reveal>
 
             <Reveal delay={120}>
-              <div className="h-full rounded-2xl border border-border bg-card p-7 shadow-soft">
+               <div className="industrial-card h-full rounded-sm border border-border bg-card p-7 shadow-soft">
                 <h3 className="font-display text-xl font-bold uppercase tracking-wide text-foreground">
                   Bairros com atendimento rápido
                 </h3>
@@ -453,7 +456,7 @@ function MobileAndCoverage() {
                   {NEIGHBORHOODS.map((b) => (
                     <li
                       key={b}
-                      className="rounded-full border border-border bg-secondary px-3.5 py-1.5 text-sm font-medium text-graphite transition-colors hover:border-accent hover:text-accent-foreground"
+                       className="rounded-sm border border-border bg-secondary px-3.5 py-1.5 text-sm font-medium text-graphite transition-colors hover:border-accent hover:text-accent-hot"
                     >
                       {b}
                     </li>
@@ -464,7 +467,7 @@ function MobileAndCoverage() {
           </div>
 
           <Reveal delay={160}>
-            <div className="mt-5 flex flex-col items-start gap-4 rounded-2xl border border-accent/40 bg-accent/10 p-6 sm:flex-row sm:items-center sm:justify-between">
+             <div className="mt-5 flex flex-col items-start gap-4 rounded-sm border border-accent/40 bg-accent/10 p-6 sm:flex-row sm:items-center sm:justify-between">
               <p className="text-sm leading-relaxed text-foreground">
                 <strong>Está na divisa ou em um bairro vizinho?</strong> Fale com a gente mesmo assim —
                 muitas vezes temos equipe já circulando pela sua região. Confirmamos a disponibilidade
@@ -474,7 +477,7 @@ function MobileAndCoverage() {
                 href={wa("Olá! Meu bairro está na lista? Quero checar disponibilidade de atendimento.")}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="shrink-0 rounded-full bg-primary px-5 py-3 text-sm font-bold text-primary-foreground transition-transform duration-300 hover:scale-105"
+                 className="shrink-0 rounded-sm bg-primary px-5 py-3 text-sm font-bold text-primary-foreground transition-transform duration-300 hover:-translate-y-0.5"
               >
                 Checar meu bairro
               </a>
@@ -488,29 +491,30 @@ function MobileAndCoverage() {
 
 function VideoGallery() {
   return (
-    <section id="videos" className="bg-background py-20 lg:py-28">
-      <div className="mx-auto max-w-6xl px-4">
+    <section id="videos" className="industrial-grid bg-graphite py-20 lg:py-28">
+      <div className="mx-auto max-w-7xl px-4">
         <SectionTitle
           kicker="RBS em ação"
           title="Conheça nosso trabalho"
           text="Veja alguns dos nossos atendimentos, instalações e acabamentos realizados em Barueri, região e São Paulo."
+          inverse
         />
-        <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-5">
+        <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {VIDEOS.map((video, i) => (
-            <Reveal key={video.title} delay={i * 80} className={i < 2 ? "lg:col-span-2" : ""}>
-              <article className="group overflow-hidden rounded-2xl border border-border bg-card shadow-soft card-lift">
+            <Reveal key={video.title} delay={i * 80} className={i === 0 ? "lg:col-span-2" : ""}>
+              <article className="group overflow-hidden rounded-sm border border-primary-foreground/20 bg-graphite shadow-soft card-lift">
                 <video
                   src={video.src}
                   controls
                   playsInline
                   preload="metadata"
                   aria-label={video.title}
-                  className="aspect-[9/16] w-full bg-primary object-cover"
+                  className={`w-full bg-graphite object-cover ${i === 0 ? "aspect-video lg:max-h-[560px]" : "aspect-[9/16] max-h-[620px]"}`}
                 />
                 <div className="p-4">
-                  <h3 className="font-display text-xl font-bold uppercase text-foreground">{video.title}</h3>
-                  <p className="mt-1 flex items-center gap-1.5 text-xs font-semibold text-muted-foreground">
-                    <MapPin className="size-3.5 text-accent-hot" /> {video.place}
+                  <h3 className="font-display text-2xl font-bold uppercase leading-none text-primary-foreground">{video.title}</h3>
+                  <p className="mt-2 flex items-center gap-1.5 text-xs font-semibold text-primary-foreground/60">
+                    <MapPin className="size-3.5 text-accent" /> {video.place}
                   </p>
                 </div>
               </article>
@@ -524,13 +528,13 @@ function VideoGallery() {
 
 function Testimonials() {
   return (
-    <section className="bg-secondary py-20 lg:py-28">
-      <div className="mx-auto max-w-6xl px-4">
+    <section className="bg-background py-20 lg:py-28">
+      <div className="mx-auto max-w-7xl px-4">
         <SectionTitle kicker="Prova social" title="Quem já foi atendido pela RBS" />
         <div className="mt-12 grid gap-5 sm:grid-cols-2">
           {TESTIMONIALS.map((t, i) => (
             <Reveal key={t.name} delay={i * 90}>
-              <figure className="h-full rounded-2xl border border-border bg-card p-6 shadow-soft card-lift">
+              <figure className="industrial-card h-full rounded-sm border border-border bg-card p-6 shadow-soft card-lift">
                 <Quote className="size-7 text-accent" />
                 <blockquote className="mt-4 text-sm leading-relaxed text-foreground">“{t.text}”</blockquote>
                 <figcaption className="mt-5 flex items-center justify-between border-t border-border pt-4">
@@ -556,25 +560,25 @@ function Testimonials() {
 function Faq() {
   const [open, setOpen] = useState<number | null>(0);
   return (
-    <section id="faq" className="bg-background py-20 lg:py-28">
+    <section id="faq" className="bg-graphite py-20 lg:py-28">
       <div className="mx-auto max-w-3xl px-4">
-        <SectionTitle kicker="FAQ" title="Perguntas frequentes" />
+        <SectionTitle kicker="FAQ" title="Perguntas frequentes" inverse />
         <div className="mt-10 space-y-3">
           {FAQS.map((f, i) => {
             const isOpen = open === i;
             return (
               <Reveal key={f.q} delay={i * 80}>
-                <div className="overflow-hidden rounded-2xl border border-border bg-card shadow-soft">
+                <div className="overflow-hidden rounded-sm border border-primary-foreground/20 bg-graphite shadow-soft">
                   <button
                     onClick={() => setOpen(isOpen ? null : i)}
                     aria-expanded={isOpen}
                     className="flex w-full items-center justify-between gap-4 px-6 py-5 text-left"
                   >
-                    <span className="font-display text-lg font-bold uppercase tracking-wide text-foreground">
+                    <span className="font-display text-xl font-bold uppercase text-primary-foreground">
                       {f.q}
                     </span>
                     <ChevronDown
-                      className={`size-5 shrink-0 text-accent-hot transition-transform duration-300 ${
+                       className={`size-5 shrink-0 text-accent transition-transform duration-300 ${
                         isOpen ? "rotate-180" : ""
                       }`}
                     />
@@ -584,7 +588,7 @@ function Faq() {
                     style={{ gridTemplateRows: isOpen ? "1fr" : "0fr" }}
                   >
                     <div className="overflow-hidden">
-                      <p className="px-6 pb-6 text-sm leading-relaxed text-muted-foreground">{f.a}</p>
+                       <p className="px-6 pb-6 text-sm leading-relaxed text-primary-foreground/65">{f.a}</p>
                     </div>
                   </div>
                 </div>
@@ -604,7 +608,7 @@ function PrivacyModal({ onClose }: { onClose: () => void }) {
       onClick={onClose}
     >
       <div
-        className="max-h-[80vh] w-full max-w-lg overflow-y-auto rounded-2xl bg-card p-7 shadow-lift"
+        className="max-h-[80vh] w-full max-w-lg overflow-y-auto rounded-sm border-t-4 border-primary bg-card p-7 shadow-lift"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-start justify-between gap-4">
@@ -641,11 +645,11 @@ function PrivacyModal({ onClose }: { onClose: () => void }) {
 
 function Footer({ onPrivacy }: { onPrivacy: () => void }) {
   return (
-    <footer className="bg-graphite py-14 text-primary-foreground">
-      <div className="mx-auto grid max-w-6xl gap-10 px-4 md:grid-cols-3">
+    <footer className="border-t border-primary-foreground/15 bg-graphite py-14 text-primary-foreground">
+      <div className="mx-auto grid max-w-7xl gap-10 px-4 md:grid-cols-3">
         <div>
           <div className="flex items-center gap-3">
-            <span className="grid size-11 place-items-center rounded-xl bg-background p-1">
+            <span className="grid size-11 place-items-center rounded-sm bg-background p-1">
               <img src={logo.url} alt="RBS Eletricista" className="size-9 object-contain" />
             </span>
             <span className="font-display text-lg font-bold tracking-wide">RBS Eletricista</span>
@@ -654,7 +658,7 @@ function Footer({ onPrivacy }: { onPrivacy: () => void }) {
             Serviços elétricos residenciais, comerciais e prediais com equipe móvel em Barueri e
             Grande São Paulo.
           </p>
-          <p className="mt-4 inline-flex items-center gap-2 rounded-full bg-accent/15 px-4 py-2 text-sm font-bold text-accent">
+          <p className="mt-4 inline-flex items-center gap-2 rounded-sm border border-accent/40 bg-accent/15 px-4 py-2 text-sm font-bold text-primary-foreground">
             <AlarmClock className="size-4" /> Plantão 24h — todos os dias
           </p>
         </div>
@@ -684,7 +688,7 @@ function Footer({ onPrivacy }: { onPrivacy: () => void }) {
         </div>
       </div>
 
-      <div className="mx-auto mt-10 flex max-w-6xl flex-col gap-3 border-t border-primary-foreground/10 px-4 pt-6 text-xs text-primary-foreground/50 sm:flex-row sm:items-center sm:justify-between">
+      <div className="mx-auto mt-10 flex max-w-7xl flex-col gap-3 border-t border-primary-foreground/10 px-4 pt-6 text-xs text-primary-foreground/50 sm:flex-row sm:items-center sm:justify-between">
         <span>© {new Date().getFullYear()} RBS Eletricista Barueri e Região. Todos os direitos reservados.</span>
         <button onClick={onPrivacy} className="text-left underline-offset-4 transition-colors hover:text-accent hover:underline">
           Política de Privacidade (LGPD)
@@ -714,7 +718,7 @@ function Landing() {
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Chamar no WhatsApp"
-        className="fixed bottom-5 right-5 z-[60] grid size-14 place-items-center rounded-full bg-whatsapp text-primary-foreground shadow-lift pulse-ring transition-transform duration-300 hover:scale-110"
+        className="fixed bottom-5 right-5 z-[60] grid size-14 place-items-center rounded-full border-2 border-primary-foreground bg-whatsapp text-primary-foreground shadow-lift pulse-ring transition-transform duration-300 hover:scale-110"
       >
         <MessageCircle className="size-7" />
       </a>
