@@ -315,7 +315,7 @@ function Hero() {
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 rounded-sm border border-primary-foreground/45 bg-graphite/30 px-7 py-4 text-base font-semibold text-primary-foreground transition-all duration-300 hover:-translate-y-1 hover:border-primary-foreground"
             >
-              Solicitar Orçamento Imediato
+              Solicitar Orçamento
             </a>
           </div>
         </Reveal>
