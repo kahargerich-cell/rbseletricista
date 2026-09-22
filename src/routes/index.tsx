@@ -390,16 +390,19 @@ function MobileAndCoverage() {
         <div className="grid items-center gap-10 lg:grid-cols-2">
           <Reveal>
             <span className="text-xs font-bold uppercase tracking-[0.2em] text-accent-hot">
-              Empresa de área de serviço
+              ATENDIMENTO A DOMICÍLIO
             </span>
             <h2 className="mt-3 font-display text-4xl font-extrabold uppercase leading-none text-foreground sm:text-5xl">
-              Você não vai até nós. Nós vamos até você.
+              VOCÊ NÃO PRECISA SE DESLOCAR ATRÁS DE SOCORRO OU ORÇAMENTO. A RBS VAI ATÉ VOCÊ.
             </h2>
             <p className="mt-5 leading-relaxed text-muted-foreground">
-              A RBS Eletricista não trabalha com loja física de balcão. Todo o atendimento é móvel: ao
-              receber seu chamado, deslocamos a equipe até o endereço informado — casa, apartamento,
-              condomínio ou comércio — já com todas as ferramentas necessárias para diagnosticar e
-              resolver o problema na mesma visita.
+              A RBS Eletricista realiza atendimento a domicílio, levando o serviço elétrico até o
+              endereço informado. O atendimento pode ser realizado em casas, apartamentos,
+              condomínios, comércios e empresas, de acordo com a necessidade de cada local.
+            </p>
+            <p className="mt-4 leading-relaxed text-muted-foreground">
+              O serviço é realizado no próprio endereço, com as ferramentas necessárias para avaliar
+              a situação e executar o reparo ou serviço elétrico necessário.
             </p>
             <a
               href={wa("Olá! Quero agendar um atendimento no meu endereço.")}
