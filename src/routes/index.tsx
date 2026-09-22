@@ -24,7 +24,7 @@ import {
 } from "lucide-react";
 import { Reveal } from "@/components/site/reveal";
 import logo from "@/assets/rbs-logo.png.asset.json";
-import heroImg from "@/assets/eletricista-altura-industrial.jpg";
+import heroImg from "@/assets/rbs-eletricista-trabalho-real.png.asset.json";
 import videoEmergencias from "@/assets/rbs-emergencias-24h.mp4.asset.json";
 import videoEmergencia from "@/assets/rbs-emergencia-24h.mp4.asset.json";
 import videoLustres from "@/assets/rbs-lustres-luxo-sao-paulo.mp4.asset.json";
@@ -275,8 +275,8 @@ function Hero() {
   return (
     <section id="inicio" className="relative min-h-[760px] overflow-hidden bg-graphite pt-28 pb-16 lg:min-h-[820px] lg:pt-40 lg:pb-20">
       <img
-        src={heroImg}
-        alt="Eletricista da RBS trabalhando em quadro elétrico durante atendimento noturno em Barueri"
+        src={heroImg.url}
+        alt="Profissional da RBS Eletricista em instalação de lustres"
         width={1280}
         height={960}
         className="absolute inset-0 size-full object-cover object-[64%_center]"
