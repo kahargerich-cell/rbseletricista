@@ -27,6 +27,7 @@ import {
 import { Reveal } from "@/components/site/reveal";
 import logo from "@/assets/rbs-logo.png.asset.json";
 import heroImg from "@/assets/rbs-hero-principal.png.asset.json";
+import professionalImg from "@/assets/rbs-profissional-sobre.jpeg.asset.json";
 import videoEmergencias from "@/assets/rbs-emergencias-24h.mp4.asset.json";
 import videoEmergencia from "@/assets/rbs-emergencia-24h.mp4.asset.json";
 import videoLustres from "@/assets/rbs-lustres-luxo-sao-paulo.mp4.asset.json";
@@ -63,6 +64,7 @@ const EMERGENCY_MSG = "EMERGÊNCIA: preciso de eletricista 24h agora. Meu endere
 
 const NAV = [
   { label: "Início", href: "#inicio" },
+  { label: "Sobre", href: "#sobre" },
   { label: "Serviços", href: "#servicos" },
   { label: "Cobertura", href: "#cobertura" },
   { label: "Vídeos", href: "#videos" },
@@ -357,6 +359,60 @@ function SectionTitle({ kicker, title, text, inverse = false }: { kicker: string
       </h2>
       {text && <p className={`mt-4 leading-relaxed ${inverse ? "text-primary-foreground/70" : "text-muted-foreground"}`}>{text}</p>}
     </Reveal>
+  );
+}
+
+function About() {
+  const qualities = [
+    { icon: ShieldCheck, title: "Formação técnica SENAI", text: "Conhecimento técnico aplicado com responsabilidade, segurança e atenção às normas." },
+    { icon: Wrench, title: "Execução profissional", text: "Diagnóstico cuidadoso, organização no serviço e soluções adequadas para cada instalação." },
+    { icon: AlarmClock, title: "Compromisso no atendimento", text: "Agilidade, pontualidade e comunicação clara do primeiro contato à conclusão do serviço." },
+  ];
+
+  return (
+    <section id="sobre" className="border-b border-primary-foreground/15 bg-graphite py-20 text-primary-foreground lg:py-28">
+      <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
+        <Reveal>
+          <div className="relative mx-auto max-w-md overflow-hidden rounded-sm border border-primary-foreground/20 bg-graphite shadow-lift">
+            <img
+              src={professionalImg.url}
+              alt="Profissional da RBS Eletricista"
+              width={768}
+              height={1024}
+              loading="lazy"
+              className="aspect-[3/4] w-full object-cover"
+            />
+            <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-graphite via-graphite/70 to-transparent px-6 pb-6 pt-20">
+              <p className="font-display text-2xl font-bold uppercase">RBS Eletricista</p>
+              <p className="text-sm text-primary-foreground/70">Barueri e Grande São Paulo</p>
+            </div>
+          </div>
+        </Reveal>
+
+        <Reveal delay={100}>
+          <span className="text-xs font-bold uppercase tracking-[0.2em] text-accent">Sobre o profissional</span>
+          <h2 className="mt-3 max-w-3xl font-display text-4xl font-extrabold uppercase leading-none sm:text-5xl">
+            Técnica, confiança e compromisso em cada atendimento
+          </h2>
+          <p className="mt-6 max-w-3xl text-base leading-relaxed text-primary-foreground/75 sm:text-lg">
+            À frente da RBS Eletricista está um profissional qualificado, com formação técnica pelo SENAI e atuação dedicada em serviços elétricos residenciais, comerciais, empresariais e condominiais.
+          </p>
+          <p className="mt-4 max-w-3xl leading-relaxed text-primary-foreground/70">
+            Cada atendimento é conduzido com avaliação criteriosa, transparência e cuidado com o imóvel, buscando segurança, acabamento de qualidade e uma solução eficiente para o cliente.
+          </p>
+
+          <div className="mt-8 grid gap-3 sm:grid-cols-3">
+            {qualities.map((item) => (
+              <div key={item.title} className="industrial-card border border-primary-foreground/15 bg-primary-foreground/5 p-5">
+                <item.icon className="size-6 text-accent" />
+                <h3 className="mt-4 font-display text-lg font-bold uppercase leading-tight">{item.title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-primary-foreground/65">{item.text}</p>
+              </div>
+            ))}
+          </div>
+        </Reveal>
+      </div>
+    </section>
   );
 }
 
@@ -762,6 +818,7 @@ function Landing() {
     <main className="bg-background">
       <Header />
       <Hero />
+      <About />
       <Services />
       <MobileAndCoverage />
       <VideoGallery />
