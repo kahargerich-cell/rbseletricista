@@ -117,14 +117,14 @@ const SERVICES = [
 
 const CITIES = ["Barueri", "São Paulo (capital)", "Osasco", "Jandira", "Santana de Parnaíba"];
 const NEIGHBORHOODS = [
-  "Jardim Audir",
+  "Alphaville",
   "Jardim Silveira",
-  "Parque dos Camargos",
-  "Jardim Tupan",
-  "Jardim Belval",
-  "Vale do Sol",
-  "Jardim Alberto",
-  "Recanto Phrynéa",
+  "Granja Viana",
+  "Pinheiros ",
+  "Vila Mariana",
+  "\n",
+  "\n",
+  "\n",
 ];
 
 const VIDEOS = [
@@ -139,22 +139,22 @@ const TESTIMONIALS = [
   {
     name: "Marcelo A.",
     place: "Jardim Belval, Barueri",
-    text: "Disjuntor geral desarmou às 2h da manhã com a casa toda sem luz. Em menos de 40 minutos a equipe chegou e resolveu na hora.",
+    text: "Disjuntor geral desarmou às 2h da manhã com a casa toda sem luz. Em menos de 40 minutos Robson chegou e resolveu na hora.",
   },
   {
     name: "Priscila R.",
     place: "Jardim Silveira, Barueri",
-    text: "Senti cheiro de queimado na tomada da cozinha. Vieram no mesmo dia, trocaram a fiação do circuito e explicaram tudo direitinho.",
+    text: "Comecei a sentir cheiro de queimado vindo da tomada da cozinha e fiquei preocupado. Entrei em contato com a RBS e consegui o atendimento no mesmo dia. Foi feita uma vistoria no circuito, me passado um orçamento e de imediato feito. Atendimento rápido e muito bem explicado.",
   },
   {
     name: "Condomínio Vale do Sol",
     place: "Barueri",
-    text: "Atendem nosso condomínio no plantão noturno. Quadro de distribuição revisado e iluminação da garagem 100%.",
+    text: "A RBS atendeu o nosso condomínio no plantão noturno. Quadro de distribuição revisado e iluminação da garagem 100%.",
   },
   {
     name: "Wagner S.",
     place: "Osasco",
-    text: "Meu comércio ficou sem energia em pleno sábado. Chegaram rápido, acharam o curto e não perdi o dia de vendas.",
+    text: "Meu comércio precisava de um up na iluminação. A RBS avaliou o espaço, identificou o que precisava ser ajustado e deixou a iluminação muito mais adequada para o ambiente. O resultado ficou ótimo.",
   },
 ];
 
@@ -472,9 +472,9 @@ function MobileAndCoverage() {
           <Reveal delay={160}>
              <div className="mt-5 flex flex-col items-start gap-4 rounded-sm border border-accent/40 bg-accent/10 p-6 sm:flex-row sm:items-center sm:justify-between">
               <p className="text-sm leading-relaxed text-foreground">
-                <strong>Está na divisa ou em um bairro vizinho?</strong> Fale com a gente mesmo assim —
-                muitas vezes temos equipe já circulando pela sua região. Confirmamos a disponibilidade
-                imediata em poucos minutos.
+                Está na divisa ou em um bairro vizinho? Fale com a RBS mesmo assim. O atendimento pode
+                estar disponível na sua região. Entre em contato pelo WhatsApp e confirme a disponibilidade
+                para o seu endereço.
               </p>
               <a
                 href={wa("Olá! Meu bairro está na lista? Quero checar disponibilidade de atendimento.")}
@@ -658,7 +658,7 @@ function Footer({ onPrivacy }: { onPrivacy: () => void }) {
             <span className="font-display text-lg font-bold tracking-wide">RBS Eletricista</span>
           </div>
           <p className="mt-4 text-sm text-primary-foreground/70">
-            Serviços elétricos residenciais, comerciais e prediais com equipe móvel em Barueri e
+            Serviços elétricos residenciais, comerciais e prediais com atendimento móvel em Barueri e
             Grande São Paulo.
           </p>
           <p className="mt-4 inline-flex items-center gap-2 rounded-sm border border-accent/40 bg-accent/15 px-4 py-2 text-sm font-bold text-primary-foreground">
@@ -682,11 +682,11 @@ function Footer({ onPrivacy }: { onPrivacy: () => void }) {
         <div>
           <h4 className="font-display text-base font-bold uppercase tracking-wide">Atendemos</h4>
           <p className="mt-4 text-sm leading-relaxed text-primary-foreground/60">
-            Eletricista 24 horas em Barueri, eletricista de emergência Osasco, eletricista Jandira,
-            eletricista Santana de Parnaíba, eletricista São Paulo capital, instalação de chuveiro,
-            troca de fiação, quadro de disjuntores, aterramento DR e DPS, Jardim Audir, Jardim
-            Silveira, Parque dos Camargos, Jardim Tupan, Jardim Belval, Vale do Sol, Jardim Alberto e
-            Recanto Phrynéa.
+            Atuamos com serviços completos de eletricista em Barueri e região, incluindo Jardim Silveira,
+            Alphaville, Granja Viana, Pinheiros e Vila Mariana, oferecendo soluções seguras e rápidas para
+            residências, comércios e empresas. Com experiência e compromisso, somos referência em Barueri,
+            São Paulo, Osasco, Santana de Parnaíba e Jandira atendendo com pontualidade, organização e
+            ótimo custo-benefício.
           </p>
         </div>
       </div>
