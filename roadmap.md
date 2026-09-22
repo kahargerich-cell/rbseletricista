@@ -5,3 +5,4 @@
 - [x] Verificar e garantir contraste acessível dos textos e botões da dobra inicial.
 - [x] Reorganizar as dobras na nova sequência solicitada.
 - [x] Atualizar o FAQ com as cinco novas perguntas e respostas da RBS.
+- [x] Alinhar o menu à ordem atual das dobras.

@@ -64,10 +64,11 @@ const EMERGENCY_MSG = "EMERGÊNCIA: preciso de eletricista 24h agora. Meu endere
 
 const NAV = [
   { label: "Início", href: "#inicio" },
-  { label: "Sobre", href: "#sobre" },
   { label: "Serviços", href: "#servicos" },
-  { label: "Cobertura", href: "#cobertura" },
-  { label: "Vídeos", href: "#videos" },
+  { label: "Atendimento a domicílio", href: "#cobertura" },
+  { label: "Sobre", href: "#sobre" },
+  { label: "RBS em ação", href: "#videos" },
+  { label: "Prova social", href: "#depoimentos" },
   { label: "FAQ", href: "#faq" },
 ];
 
@@ -646,7 +647,7 @@ function VideoGallery() {
 
 function Testimonials() {
   return (
-    <section className="bg-background py-20 lg:py-28">
+    <section id="depoimentos" className="bg-background py-20 lg:py-28">
       <div className="mx-auto max-w-7xl px-4">
         <SectionTitle kicker="Prova social" title="Quem já foi atendido pela RBS" />
         <div className="mt-12 grid gap-5 sm:grid-cols-2">
