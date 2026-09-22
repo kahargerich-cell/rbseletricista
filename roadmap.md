@@ -4,3 +4,4 @@
 - [x] Criar seção Sobre com a foto enviada e destacar qualidades profissionais e formação SENAI.
 - [x] Verificar e garantir contraste acessível dos textos e botões da dobra inicial.
 - [x] Reorganizar as dobras na nova sequência solicitada.
+- [ ] Atualizar o FAQ com as cinco novas perguntas e respostas da RBS.
