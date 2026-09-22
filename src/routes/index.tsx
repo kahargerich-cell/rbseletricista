@@ -291,12 +291,12 @@ function Hero() {
             Emergência elétrica agora
           </span>
           <h1 className="mt-5 font-display text-5xl font-extrabold uppercase leading-[0.95] text-primary-foreground sm:text-6xl lg:text-7xl">
-            Eletricista de Emergência 24 Horas em Barueri e Região
+            ELETRICISTA 24 HORAS EM BARUERI E REGIÃO
           </h1>
           <p className="mt-6 max-w-2xl text-base leading-relaxed text-primary-foreground/85 sm:text-lg">
             Está com um problema elétrico agora? Apagões, cheiro de queimado ou disjuntores
-            desarmando? Nossa equipe móvel vai até a sua residência ou comércio com rapidez e total
-            segurança.
+            desarmando?{"\u00a0"}A RBS realiza atendimento elétrico emergencial em residências,
+            comércios, empresas e condomínios, em Barueri e região, 24 horas por dia.
           </p>
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
