@@ -1,8 +1,10 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import {
   AlarmClock,
   ChevronDown,
+  ChevronLeft,
+  ChevronRight,
   Cable,
   Gauge,
   Home,
@@ -493,6 +495,22 @@ function MobileAndCoverage() {
 }
 
 function VideoGallery() {
+  const trackRef = useRef<HTMLDivElement>(null);
+
+  const scrollByCard = (dir: 1 | -1) => {
+    const track = trackRef.current;
+    if (!track) return;
+    const card = track.querySelector("article");
+    const step = card ? card.clientWidth + 20 : 320;
+    track.scrollBy({ left: dir * step, behavior: "smooth" });
+  };
+
+  const pauseOthers = (current: HTMLVideoElement) => {
+    trackRef.current?.querySelectorAll("video").forEach((v: HTMLVideoElement) => {
+      if (v !== current) v.pause();
+    });
+  };
+
   return (
     <section id="videos" className="industrial-grid bg-graphite py-20 lg:py-28">
       <div className="mx-auto max-w-7xl px-4">
@@ -502,27 +520,53 @@ function VideoGallery() {
           text="Veja alguns dos nossos atendimentos, instalações e acabamentos realizados em Barueri, região e São Paulo."
           inverse
         />
-        <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {VIDEOS.map((video, i) => (
-            <Reveal key={video.title} delay={i * 80} className={i === 0 ? "lg:col-span-2" : ""}>
-              <article className="group overflow-hidden rounded-sm border border-primary-foreground/20 bg-graphite shadow-soft card-lift">
-                <video
-                  src={video.src}
-                  controls
-                  playsInline
-                  preload="metadata"
-                  aria-label={video.title}
-                  className={`w-full bg-graphite object-cover ${i === 0 ? "aspect-video lg:max-h-[560px]" : "aspect-[9/16] max-h-[620px]"}`}
-                />
-                <div className="p-4">
-                  <h3 className="font-display text-2xl font-bold uppercase leading-none text-primary-foreground">{video.title}</h3>
-                  <p className="mt-2 flex items-center gap-1.5 text-xs font-semibold text-primary-foreground/60">
-                    <MapPin className="size-3.5 text-accent" /> {video.place}
-                  </p>
-                </div>
-              </article>
-            </Reveal>
-          ))}
+
+        <div className="mt-12">
+          <div className="mb-4 flex justify-end gap-2">
+            <button
+              type="button"
+              onClick={() => scrollByCard(-1)}
+              aria-label="Vídeo anterior"
+              className="flex size-10 items-center justify-center rounded-sm border border-primary-foreground/25 text-primary-foreground transition-colors hover:border-accent hover:text-accent"
+            >
+              <ChevronLeft className="size-5" />
+            </button>
+            <button
+              type="button"
+              onClick={() => scrollByCard(1)}
+              aria-label="Próximo vídeo"
+              className="flex size-10 items-center justify-center rounded-sm border border-primary-foreground/25 text-primary-foreground transition-colors hover:border-accent hover:text-accent"
+            >
+              <ChevronRight className="size-5" />
+            </button>
+          </div>
+
+          <div
+            ref={trackRef}
+            className="flex snap-x snap-mandatory gap-5 overflow-x-auto pb-4 [scrollbar-width:thin]"
+          >
+            {VIDEOS.map((video) => (
+              <Reveal key={video.title} className="w-[260px] shrink-0 snap-start sm:w-[300px]">
+                <article className="group h-full overflow-hidden rounded-sm border border-primary-foreground/20 bg-graphite shadow-soft card-lift">
+                  <video
+                    src={video.src}
+                    controls
+                    playsInline
+                    preload="metadata"
+                    aria-label={video.title}
+                    onPlay={(e) => pauseOthers(e.currentTarget)}
+                    className="aspect-[9/16] w-full bg-graphite object-cover"
+                  />
+                  <div className="p-4">
+                    <h3 className="font-display text-lg font-bold uppercase leading-tight text-primary-foreground">{video.title}</h3>
+                    <p className="mt-2 flex items-center gap-1.5 text-xs font-semibold text-primary-foreground/60">
+                      <MapPin className="size-3.5 text-accent" /> {video.place}
+                    </p>
+                  </div>
+                </article>
+              </Reveal>
+            ))}
+          </div>
         </div>
       </div>
     </section>
