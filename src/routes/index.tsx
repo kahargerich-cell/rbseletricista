@@ -130,11 +130,11 @@ const NEIGHBORHOODS = [
 ];
 
 const VIDEOS = [
-  { src: videoLustres.url, title: "Instalação de lustres de luxo", place: "São Paulo" },
-  { src: videoLuxoSaoPaulo.url, title: "Serviço elétrico de alto padrão", place: "São Paulo" },
-  { src: videoEmergencia.url, title: "Atendimento de emergência 24 horas", place: "Barueri e região" },
+  { src: videoLustres.url, title: "ILUMINAÇÃO LED", place: "Santana de Parnaíba" },
+  { src: videoLuxoSaoPaulo.url, title: "INSTALAÇÃO DE LUSTRES DE LUXO", place: "Santana de Parnaíba" },
+  { src: videoEmergencia.url, title: "PROJETO DE ILUMINAÇÃO RESIDENCIAL", place: "Alphaville" },
   { src: videoLuxo.url, title: "Acabamento e instalação profissional", place: "Barueri e região" },
-  { src: videoEmergencias.url, title: "Plantão para emergências elétricas", place: "Atendimento 24 horas" },
+  { src: videoEmergencias.url, title: "ILUMINAÇÃO EXTERNA", place: "Osasco" },
 ];
 
 const TESTIMONIALS = [
