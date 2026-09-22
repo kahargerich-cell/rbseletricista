@@ -301,14 +301,14 @@ function Hero() {
 
       <div className="relative mx-auto grid max-w-7xl gap-14 px-4">
         <Reveal className="max-w-4xl border-l-4 border-accent pl-5 sm:pl-8">
-          <span className="inline-flex items-center gap-2 border border-primary-foreground/25 bg-graphite/60 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.16em] text-primary-foreground">
+          <span className="inline-flex items-center gap-2 border border-primary-foreground/40 bg-graphite/90 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.16em] text-primary-foreground">
             <span className="size-2 animate-pulse bg-accent" />
             Emergência elétrica agora
           </span>
           <h1 className="mt-5 font-display text-5xl font-extrabold uppercase leading-[0.95] text-primary-foreground sm:text-6xl lg:text-7xl">
             ELETRICISTA 24 HORAS EM BARUERI E REGIÃO
           </h1>
-          <p className="mt-6 max-w-2xl text-base leading-relaxed text-primary-foreground/85 sm:text-lg">
+          <p className="mt-6 max-w-2xl text-base font-medium leading-relaxed text-primary-foreground sm:text-lg">
             Está com um problema elétrico agora? Apagões, cheiro de queimado ou disjuntores
             desarmando?{"\u00a0"}A RBS realiza atendimento elétrico emergencial em residências,
             comércios, empresas e condomínios, em Barueri e região, 24 horas por dia.
@@ -319,7 +319,7 @@ function Hero() {
               href={wa("EMERGÊNCIA: preciso de eletricista 24h agora. Meu endereço é:")}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 rounded-sm bg-primary px-7 py-4 text-base font-bold text-primary-foreground shadow-accent transition-transform duration-300 hover:-translate-y-1"
+              className="inline-flex items-center justify-center gap-2 rounded-sm bg-primary px-7 py-4 text-base font-bold text-primary-foreground shadow-accent outline-none transition-transform duration-300 hover:-translate-y-1 focus-visible:ring-2 focus-visible:ring-primary-foreground focus-visible:ring-offset-2 focus-visible:ring-offset-graphite"
             >
               <MessageCircle className="size-5" />
               Chamar no WhatsApp (Emergência)
@@ -328,14 +328,14 @@ function Hero() {
               href={wa("Olá! Gostaria de solicitar um orçamento para serviço elétrico.")}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 rounded-sm border border-primary-foreground/45 bg-graphite/30 px-7 py-4 text-base font-semibold text-primary-foreground transition-all duration-300 hover:-translate-y-1 hover:border-primary-foreground"
+              className="inline-flex items-center justify-center gap-2 rounded-sm border border-primary-foreground/70 bg-graphite/90 px-7 py-4 text-base font-bold text-primary-foreground outline-none transition-all duration-300 hover:-translate-y-1 hover:border-primary-foreground focus-visible:ring-2 focus-visible:ring-primary-foreground focus-visible:ring-offset-2 focus-visible:ring-offset-graphite"
             >
               Solicitar Orçamento
             </a>
           </div>
         </Reveal>
 
-        <div className="overflow-hidden border-y border-primary-foreground/20 bg-graphite/70 py-3 backdrop-blur-sm">
+        <div className="overflow-hidden border-y border-primary-foreground/30 bg-graphite/90 py-3 backdrop-blur-sm">
           <div className="credential-track flex gap-4 px-4">
             {[...badges, ...badges].map((b, i) => (
               <div key={`${b.label}-${i}`} aria-hidden={i >= badges.length} className="flex min-w-[260px] items-center gap-3 border-r border-primary-foreground/20 px-5 py-2 sm:min-w-[340px]">
