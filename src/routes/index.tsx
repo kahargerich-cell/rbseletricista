@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import {
   AlarmClock,
   ChevronDown,
@@ -506,7 +506,7 @@ function VideoGallery() {
   };
 
   const pauseOthers = (current: HTMLVideoElement) => {
-    trackRef.current?.querySelectorAll("video").forEach((v) => {
+    trackRef.current?.querySelectorAll("video").forEach((v: HTMLVideoElement) => {
       if (v !== current) v.pause();
     });
   };
