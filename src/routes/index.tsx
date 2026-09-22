@@ -818,9 +818,9 @@ function Landing() {
     <main className="bg-background">
       <Header />
       <Hero />
-      <About />
       <Services />
       <MobileAndCoverage />
+      <About />
       <VideoGallery />
       <Testimonials />
       <Faq />
