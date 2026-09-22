@@ -24,7 +24,7 @@ import {
 } from "lucide-react";
 import { Reveal } from "@/components/site/reveal";
 import logo from "@/assets/rbs-logo.png.asset.json";
-import heroImg from "@/assets/rbs-eletricista-trabalho-real.png.asset.json";
+import heroImg from "@/assets/rbs-hero-lustres.png.asset.json";
 import videoEmergencias from "@/assets/rbs-emergencias-24h.mp4.asset.json";
 import videoEmergencia from "@/assets/rbs-emergencia-24h.mp4.asset.json";
 import videoLustres from "@/assets/rbs-lustres-luxo-sao-paulo.mp4.asset.json";
