@@ -268,8 +268,8 @@ function Header() {
 function Hero() {
   const badges = [
     { icon: AlarmClock, label: "Plantão 24h" },
-    { icon: Truck, label: "Atendimento em domicílio" },
-    { icon: ShieldCheck, label: "Equipe técnica qualificada" },
+    { icon: Truck, label: "ATENDIMENTO A DOMICÍLIO" },
+    { icon: ShieldCheck, label: "TÉCNICO QUALIFICADO" },
   ];
 
   return (
