@@ -175,20 +175,24 @@ const TESTIMONIALS = [
 
 const FAQS = [
   {
-    q: "A RBS atende 24 horas de verdade?",
-    a: "Sim. Mantemos plantão real 24 horas, todos os dias, inclusive finais de semana e feriados. À noite e de madrugada o atendimento é feito pela equipe móvel de emergência.",
+    q: "A RBS atende emergências elétricas 24 horas?",
+    a: "Sim. A RBS realiza atendimentos emergenciais 24 horas por dia, em Barueri e região, para situações como quedas de energia, curtos-circuitos, disjuntores desarmando, tomadas aquecendo e outros problemas elétricos.",
   },
   {
-    q: "Preciso levar o equipamento ou ir até a loja?",
-    a: "Não. Somos uma empresa de área de serviço: a equipe vai até o seu endereço com ferramentas, instrumentos de medição e materiais básicos para resolver no local.",
+    q: "Quais regiões a RBS atende?",
+    a: "A RBS atende Barueri e região, incluindo bairros como Jardim Silveira, Parque dos Camargos, Jardim Audir, Jardim Tupan, Jardim Belval, Vale do Sol, Jardim Alberto e Recanto Phrynéa, além de Jandira, Santana de Parnaíba e outras regiões da Grande São Paulo.",
   },
   {
-    q: "Quanto tempo a equipe demora para chegar?",
-    a: "Em Barueri e bairros próximos, o tempo médio em emergências é de 30 a 60 minutos, variando conforme trânsito e a fila de chamados do plantão.",
+    q: "A RBS realiza atendimento no local?",
+    a: "Sim. A RBS vai até o local para realizar atendimentos em residências, comércios, empresas, condomínios e prédios, avaliando a necessidade e realizando o serviço adequado.",
   },
   {
-    q: "Quais as formas de pagamento aceitas no atendimento local?",
-    a: "Aceitamos PIX, dinheiro, cartão de débito e crédito (com opção de parcelamento). O valor é combinado antes de iniciar o serviço, sem surpresas.",
+    q: "A RBS desenvolve projetos de iluminação do zero?",
+    a: "Sim. A RBS desenvolve projetos de iluminação desde o início, considerando o ambiente, a necessidade de iluminação e o resultado desejado. O serviço atende projetos residenciais, comerciais, prediais e áreas externas, como jardins, piscinas e áreas gourmet.",
+  },
+  {
+    q: "Há quanto tempo a RBS atua no mercado?",
+    a: "A RBS atua há 12 anos no mercado, oferecendo serviços elétricos para residências, comércios, empresas, condomínios e prédios.",
   },
 ];
 
