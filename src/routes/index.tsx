@@ -354,7 +354,7 @@ function Services() {
         <SectionTitle
           kicker="Catálogo de serviços"
           title="Tudo em elétrica, feito no seu endereço"
-          text="Da emergência noturna ao projeto de iluminação: técnicos equipados, laudo do problema e reparo no mesmo atendimento."
+          text="Da emergência noturna ao projeto de iluminação: técnico equipado, laudo do problema e reparo no mesmo atendimento."
         />
         <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {SERVICES.map((s, i) => (
