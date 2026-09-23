@@ -33,7 +33,7 @@ import videoEmergencia from "@/assets/rbs-emergencia-24h.mp4.asset.json";
 import videoLustres from "@/assets/rbs-lustres-luxo-sao-paulo.mp4.asset.json";
 import videoLuxo from "@/assets/rbs-servico-luxo.mp4.asset.json";
 import videoLuxoSaoPaulo from "@/assets/rbs-servico-luxo-sao-paulo.mp4.asset.json";
-import socialImage from "@/assets/rbs-compartilhamento.jpg.asset.json";
+import socialImage from "@/assets/rbs-compartilhamento-profissional.jpg.asset.json";
 
 const SOCIAL_TITLE = "RBS Eletricista Barueri & Região | Elétrica do Projeto à Emergência 24h";
 const SOCIAL_DESCRIPTION =
