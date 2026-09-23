@@ -457,10 +457,10 @@ function Services() {
 
 function MobileAndCoverage() {
   const mobileItems = [
-    { icon: Truck, t: "Equipe móvel completa", d: "Van equipada com ferramentas, escadas e instrumentos de medição." },
-    { icon: Home, t: "Casa, apartamento ou comércio", d: "Atendemos residências, condomínios, lojas e escritórios." },
-    { icon: AlarmClock, t: "Plantão real 24h", d: "Madrugada, feriado e fim de semana com o mesmo padrão técnico." },
-    { icon: ShieldCheck, t: "Preço combinado antes", d: "Diagnóstico e valor aprovados por você antes de iniciar." },
+    { icon: Truck, t: "A RBS VAI ATÉ VOCÊ", d: "O atendimento é realizado no seu endereço, com as ferramentas e equipamentos necessários para avaliar e executar o serviço." },
+    { icon: Home, t: "RESIDÊNCIAS, CONDOMÍNIOS E EMPRESAS", d: "Atendimento em casas, apartamentos, condomínios, comércios, escritórios e empresas." },
+    { icon: AlarmClock, t: "ATENDIMENTO 24 HORAS", d: "Madrugada, feriado e fim de semana com o mesmo padrão técnico." },
+    { icon: ShieldCheck, t: "SERVIÇO E VALOR ALINHADOS ANTES", d: "O problema é avaliado no local e o serviço é explicado antes da execução, com o valor combinado previamente." },
   ];
 
   return (
