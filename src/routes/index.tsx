@@ -190,7 +190,7 @@ const FAQS = [
   },
   {
     q: "QUAIS REGIÕES A RBS ATENDE?",
-    a: "Não. A RBS não possui um ponto físico para receber clientes. O atendimento é realizado diretamente no endereço do cliente, seja para uma emergência elétrica, avaliação do problema ou orçamento. A RBS vai até residências, comércios, empresas, condomínios e prédios para realizar o atendimento necessário.",
+    a: "A RBS atende Barueri e região, incluindo bairros de Barueri e cidades próximas, além de outros locais da Grande São Paulo conforme a necessidade do atendimento. Consulte a disponibilidade para o seu endereço pelo WhatsApp.",
   },
   {
     q: "A RBS desenvolve projetos de iluminação do zero?",
