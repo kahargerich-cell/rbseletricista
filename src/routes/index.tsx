@@ -189,8 +189,8 @@ const FAQS = [
     a: "A RBS atende Barueri e região, incluindo bairros como Jardim Silveira, Parque dos Camargos, Jardim Audir, Jardim Tupan, Jardim Belval, Vale do Sol, Jardim Alberto e Recanto Phrynéa, além de Jandira, Santana de Parnaíba e outras regiões da Grande São Paulo.",
   },
   {
-    q: "A RBS realiza atendimento no local?",
-    a: "Sim. A RBS vai até o local para realizar atendimentos em residências, comércios, empresas, condomínios e prédios, avaliando a necessidade e realizando o serviço adequado.",
+    q: "A RBS POSSUI UM LOCAL FÍSICO PARA ATENDIMENTO AO CLIENTE?",
+    a: "A RBS não possui um ponto físico para receber clientes. O atendimento é realizado diretamente no endereço do cliente, seja para uma emergência elétrica, avaliação do problema ou orçamento. A RBS vai até residências, comércios, empresas, condomínios e prédios para realizar o atendimento necessário.",
   },
   {
     q: "A RBS desenvolve projetos de iluminação do zero?",
