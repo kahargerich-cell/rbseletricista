@@ -185,11 +185,11 @@ const FAQS = [
     a: "Sim. A RBS realiza atendimentos emergenciais 24 horas por dia, em Barueri e região, para situações como quedas de energia, curtos-circuitos, disjuntores desarmando, tomadas aquecendo e outros problemas elétricos.",
   },
   {
-    q: "Quais regiões a RBS atende?",
-    a: "A RBS atende Barueri e região, incluindo bairros como Jardim Silveira, Parque dos Camargos, Jardim Audir, Jardim Tupan, Jardim Belval, Vale do Sol, Jardim Alberto e Recanto Phrynéa, além de Jandira, Santana de Parnaíba e outras regiões da Grande São Paulo.",
+    q: "A RBS POSSUI UM LOCAL FÍSICO PARA ATENDIMENTO AO CLIENTE?",
+    a: "Não. A RBS não possui um ponto físico para receber clientes. O atendimento é realizado diretamente no endereço informado, seja para uma emergência elétrica, avaliação do problema ou orçamento. A RBS vai até você para realizar o serviço necessário.",
   },
   {
-    q: "A RBS POSSUI UM LOCAL FÍSICO PARA ATENDIMENTO AO CLIENTE?",
+    q: "QUAIS REGIÕES A RBS ATENDE?",
     a: "Não. A RBS não possui um ponto físico para receber clientes. O atendimento é realizado diretamente no endereço do cliente, seja para uma emergência elétrica, avaliação do problema ou orçamento. A RBS vai até residências, comércios, empresas, condomínios e prédios para realizar o atendimento necessário.",
   },
   {
