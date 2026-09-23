@@ -118,6 +118,11 @@ const SERVICES = [
     title: "Iluminação decorativa",
     text: "Área gourmet, jardim e piscina com iluminação cênica e segura.",
   },
+  {
+    icon: Cable,
+    title: "Montagem de infraestrutura industrial",
+    text: "Montagem de infraestrutura elétrica para instalações industriais.",
+  },
 ];
 
 const CITIES = ["Barueri", "São Paulo (capital)", "Osasco", "Jandira", "Santana de Parnaíba"];
