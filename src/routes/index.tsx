@@ -121,7 +121,7 @@ const SERVICES = [
   {
     icon: Cable,
     title: "Montagem de infraestrutura industrial",
-    text: "Montagem de infraestrutura elétrica para instalações industriais.",
+    text: "Instalação de eletrodutos galvanizados, perfilados e eletrocalhas para organização e distribuição da infraestrutura elétrica.",
   },
 ];
 
