@@ -33,26 +33,26 @@ import videoEmergencia from "@/assets/rbs-emergencia-24h.mp4.asset.json";
 import videoLustres from "@/assets/rbs-lustres-luxo-sao-paulo.mp4.asset.json";
 import videoLuxo from "@/assets/rbs-servico-luxo.mp4.asset.json";
 import videoLuxoSaoPaulo from "@/assets/rbs-servico-luxo-sao-paulo.mp4.asset.json";
+import socialImage from "@/assets/rbs-compartilhamento.jpg.asset.json";
+
+const SOCIAL_TITLE = "RBS Eletricista Barueri & Região | Elétrica do Projeto à Emergência 24h";
+const SOCIAL_DESCRIPTION =
+  "Serviços elétricos residenciais, comerciais, prediais e industriais em Barueri e região. Da montagem da infraestrutura ao atendimento emergencial 24 horas.";
+const SOCIAL_IMAGE = `https://rbseletricista.lovable.app${socialImage.url}`;
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      {
-        title: "Eletricista 24h em Barueri e Região | RBS Eletricista",
-      },
-      {
-        name: "description",
-        content:
-          "Eletricista de emergência 24 horas em Barueri, Osasco, Jandira e São Paulo. Curto-circuito, quadros, disjuntores e fiação. Atendimento móvel no seu endereço.",
-      },
-      { property: "og:title", content: "Eletricista 24h em Barueri e Região | RBS Eletricista" },
-      {
-        property: "og:description",
-        content:
-          "Plantão elétrico 24 horas em Barueri e região. Equipe móvel vai até sua casa, condomínio ou comércio com rapidez e segurança.",
-      },
+      { title: SOCIAL_TITLE },
+      { name: "description", content: SOCIAL_DESCRIPTION },
+      { property: "og:title", content: SOCIAL_TITLE },
+      { property: "og:description", content: SOCIAL_DESCRIPTION },
+      { property: "og:image", content: SOCIAL_IMAGE },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: SOCIAL_TITLE },
+      { name: "twitter:description", content: SOCIAL_DESCRIPTION },
+      { name: "twitter:image", content: SOCIAL_IMAGE },
     ],
   }),
   component: Landing,
