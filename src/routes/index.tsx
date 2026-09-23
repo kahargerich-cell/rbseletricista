@@ -803,10 +803,7 @@ function Footer({ onPrivacy }: { onPrivacy: () => void }) {
         <div>
           <h4 className="font-display text-base font-bold uppercase tracking-wide">Atendemos</h4>
           <p className="mt-4 text-sm leading-relaxed text-primary-foreground/60">
-            A RBS atua com serviços completos de eletricista em Barueri e região, incluindo Jardim Silveira,
-            Alphaville, Granja Viana, Pinheiros e Vila Mariana, oferecendo soluções seguras e rápidas para
-            residências, comércios e empresas. Com experiência e compromisso, somos referência em Barueri,
-            São Paulo, Osasco, Santana de Parnaíba e Jandira atendendo com pontualidade e organização.
+            Atuamos com serviços completos de eletricista e estamos preparados para atender desde pequenos reparos emergenciais até projetos elétricos completos, incluindo instalação de lustres de grande porte, troca de fiação, disjuntores e painéis, instalação de tomadas e iluminação LED, aterramento e atendimento de curto-circuito.
           </p>
         </div>
       </div>
