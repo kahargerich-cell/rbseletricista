@@ -190,7 +190,7 @@ const FAQS = [
   },
   {
     q: "QUAIS REGIÕES A RBS ATENDE?",
-    a: "A RBS atende Barueri e região, incluindo bairros de Barueri e cidades próximas, além de outros locais da Grande São Paulo conforme a necessidade do atendimento. Consulte a disponibilidade para o seu endereço pelo WhatsApp.",
+    a: "A RBS atende Barueri e região, incluindo Jardim Silveira e Alphaville, além de Granja Viana, Pinheiros, Vila Mariana, São Paulo, Osasco, Santana de Parnaíba e Jandira. Mora em outra cidade ou bairro? Consulte a RBS pelo WhatsApp e verificamos a disponibilidade de deslocamento para o seu endereço.",
   },
   {
     q: "A RBS desenvolve projetos de iluminação do zero?",
