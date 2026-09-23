@@ -190,7 +190,7 @@ const FAQS = [
   },
   {
     q: "A RBS POSSUI UM LOCAL FÍSICO PARA ATENDIMENTO AO CLIENTE?",
-    a: "A RBS não possui um ponto físico para receber clientes. O atendimento é realizado diretamente no endereço do cliente, seja para uma emergência elétrica, avaliação do problema ou orçamento. A RBS vai até residências, comércios, empresas, condomínios e prédios para realizar o atendimento necessário.",
+    a: "Não. A RBS não possui um ponto físico para receber clientes. O atendimento é realizado diretamente no endereço do cliente, seja para uma emergência elétrica, avaliação do problema ou orçamento. A RBS vai até residências, comércios, empresas, condomínios e prédios para realizar o atendimento necessário.",
   },
   {
     q: "A RBS desenvolve projetos de iluminação do zero?",
