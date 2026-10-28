@@ -34,6 +34,7 @@ import videoLustres from "@/assets/rbs-lustres-luxo-sao-paulo.mp4.asset.json";
 import videoLuxo from "@/assets/rbs-servico-luxo.mp4.asset.json";
 import videoLuxoSaoPaulo from "@/assets/rbs-servico-luxo-sao-paulo.mp4.asset.json";
 import socialImage from "@/assets/rbs-compartilhamento-profissional.jpg.asset.json";
+import adscomigoSymbol from "@/assets/adscomigo_symbol.png.asset.json";
 
 const SOCIAL_TITLE = "RBS Eletricista Barueri & Região | Elétrica do Projeto à Emergência 24h";
 const SOCIAL_DESCRIPTION =
@@ -813,6 +814,19 @@ function Footer({ onPrivacy }: { onPrivacy: () => void }) {
         <button onClick={onPrivacy} className="text-left underline-offset-4 transition-colors hover:text-accent hover:underline">
           Política de Privacidade (LGPD)
         </button>
+      </div>
+
+      <div className="mx-auto mt-6 flex max-w-7xl items-center justify-center gap-1.5 px-4 text-[11px] text-primary-foreground/45 sm:text-xs">
+        <span>Desenvolvido por</span>
+        <a
+          href="https://adscomigo.lovable.app/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center gap-1 font-semibold text-primary-foreground/70 transition-colors hover:text-accent"
+        >
+          AdsComigo
+          <img src={adscomigoSymbol.url} alt="AdsComigo" className="h-3.5 w-auto object-contain" />
+        </a>
       </div>
     </footer>
   );
