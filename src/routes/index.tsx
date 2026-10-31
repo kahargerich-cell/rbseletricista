@@ -809,7 +809,7 @@ function Footer({ onPrivacy }: { onPrivacy: () => void }) {
         </div>
       </div>
 
-      <div className="mx-auto mt-10 flex max-w-7xl flex-col gap-3 border-t border-primary-foreground/10 px-4 pt-6 text-xs text-primary-foreground/50 lg:flex-row lg:items-center lg:justify-between">
+      <div className="mx-auto mt-10 flex max-w-7xl flex-col items-center gap-3 border-t border-primary-foreground/10 px-4 pt-6 text-center text-xs text-primary-foreground/50 lg:flex-row lg:items-center lg:justify-between lg:text-left">
         <span>© {new Date().getFullYear()} RBS Eletricista Barueri e Região. Todos os direitos reservados.</span>
         <button onClick={onPrivacy} className="text-left underline-offset-4 transition-colors hover:text-accent hover:underline">
           Política de Privacidade (LGPD)
