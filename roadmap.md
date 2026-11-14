@@ -6,3 +6,4 @@
 - [x] Reorganizar as dobras na nova sequência solicitada.
 - [x] Atualizar o FAQ com as cinco novas perguntas e respostas da RBS.
 - [x] Alinhar o menu à ordem atual das dobras.
+- [x] Instalar o rastreamento do Google (GTM-PLHT4Z56) em todas as páginas.
